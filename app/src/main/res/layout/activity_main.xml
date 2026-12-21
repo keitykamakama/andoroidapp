@@ -5,15 +5,101 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/beige"
     tools:context=".MainActivity">
 
-    <TextView
+    <ImageView
+        android:id="@+id/mapImageView"
+        android:layout_width="wrap_content"
+        android:layout_height="820dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/android_map" />
+
+    <View
+        android:id="@+id/LappeenrantaBtn"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:background="@drawable/button_custom"
+        android:backgroundTint="@null"
+        android:clickable="true"
+        android:focusable="true"
+        android:foregroundGravity="center"
+        android:padding="0dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintBottom_toBottomOf="@+id/mapImageView"
+        app:layout_constraintEnd_toEndOf="@+id/mapImageView"
+        app:layout_constraintHorizontal_bias="0.979"
+        app:layout_constraintStart_toStartOf="@+id/mapImageView"
+        app:layout_constraintTop_toTopOf="@+id/mapImageView"
+        app:layout_constraintVertical_bias="0.333" />
+
+    <View
+        android:id="@+id/HelsinkiBtn"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:background="@drawable/button_custom"
+        android:backgroundTint="@null"
+        android:clickable="true"
+        android:focusable="true"
+        android:foregroundGravity="center"
+        android:padding="0dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintBottom_toBottomOf="@+id/mapImageView"
+        app:layout_constraintEnd_toEndOf="@+id/mapImageView"
+        app:layout_constraintHorizontal_bias="0.246"
+        app:layout_constraintStart_toStartOf="@+id/mapImageView"
+        app:layout_constraintTop_toTopOf="@+id/mapImageView"
+        app:layout_constraintVertical_bias="0.515" />
+
+    <View
+        android:id="@+id/TalinnBtn"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:background="@drawable/button_custom"
+        android:backgroundTint="@null"
+        android:clickable="true"
+        android:focusable="true"
+        android:foregroundGravity="center"
+        android:padding="0dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintBottom_toBottomOf="@+id/mapImageView"
+        app:layout_constraintEnd_toEndOf="@+id/mapImageView"
+        app:layout_constraintHorizontal_bias="0.222"
+        app:layout_constraintStart_toStartOf="@+id/mapImageView"
+        app:layout_constraintTop_toTopOf="@+id/mapImageView"
+        app:layout_constraintVertical_bias="0.679" />
+
+    <View
+        android:id="@+id/TanpereBtn"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:background="@drawable/button_custom"
+        android:backgroundTint="@null"
+        android:clickable="true"
+        android:focusable="true"
+        android:foregroundGravity="center"
+        android:padding="0dp"
+        android:stateListAnimator="@null"
+        app:layout_constraintBottom_toBottomOf="@+id/mapImageView"
+        app:layout_constraintEnd_toEndOf="@+id/mapImageView"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/mapImageView"
+        app:layout_constraintTop_toTopOf="@+id/mapImageView"
+        app:layout_constraintVertical_bias="0.228" />
+
+    <Button
+        android:id="@+id/decideBtn"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
+        android:text="Decide"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@+id/mapImageView"
+        app:layout_constraintVertical_bias=".5" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
