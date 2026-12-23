@@ -2,6 +2,7 @@
     <string name="app_name">My Travel Diary</string>
     <string name="image_description">Map</string>
 
+    <!-- city  -->
     <string-array name="city">
         <item>Lappeenranta</item>
         <item>Tampere</item>
