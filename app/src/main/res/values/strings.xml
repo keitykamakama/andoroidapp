@@ -1,4 +1,3 @@
 <resources>
-    <string name="app_name">My Travel Diary</string>
-    <string name="image_description">Map</string>
+    <string name="app_name">My Application</string>
 </resources>
