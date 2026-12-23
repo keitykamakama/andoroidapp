@@ -9,6 +9,7 @@ import androidx.core.view.WindowInsetsCompat
 
 class DetailedActivity : AppCompatActivity() {
     val listView = findViewById<ListView>(R.id.imageList)
+    val city = intent.getParcelableExtra<City>("CITY")
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -19,6 +20,6 @@ class DetailedActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-        listView.setAdap
+        listView.adapter
     }
 }
