@@ -9,7 +9,7 @@
     tools:context=".DetailedActivity">
 
     <TextView
-        android:id="@+id/city_title"
+        android:id="@+id/cityTitleTextView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Lappeenranta"
@@ -20,7 +20,7 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/city_description"
+        android:id="@+id/cityDescriptionTextView"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginStart="8dp"
@@ -30,41 +30,14 @@
         android:text="CityDescription"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/city_title" />
-
-    <ImageView
-        android:id="@+id/imageView"
-        android:layout_width="122dp"
-        android:layout_height="157dp"
-        android:adjustViewBounds="true"
-        android:rotation="90"
-        app:layout_constraintStart_toStartOf="parent"
-        app:srcCompat="@drawable/img_lpn_cottage"
-        tools:layout_editor_absoluteY="427dp" />
-
-    <TextView
-        android:id="@+id/imageTitleTextView"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="ImageTitle"
-        android:textSize="16sp"
-        app:layout_constraintStart_toEndOf="@+id/imageView"
-        app:layout_constraintTop_toTopOf="@+id/imageView" />
-
-    <TextView
-        android:id="@+id/imageDescriptionTextView"
-        android:layout_width="284dp"
-        android:layout_height="134dp"
-        android:text="Description"
-        app:layout_constraintBottom_toBottomOf="@+id/imageView"
-        app:layout_constraintStart_toEndOf="@+id/imageView"
-        app:layout_constraintStart_toStartOf="@+id/imageTitleTextView" />
+        app:layout_constraintTop_toBottomOf="@+id/cityTitleTextView" />
 
     <ListView
         android:id="@+id/imageList"
-        android:layout_width="409dp"
-        android:layout_height="305dp"
-        tools:layout_editor_absoluteX="0dp"
-        tools:layout_editor_absoluteY="584dp" />
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cityDescriptionTextView"
+        tools:layout_editor_absoluteX="0dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -30,15 +30,9 @@
     </string-array>
 
     <string-array name="img_lpn_descriptions">
-        <item>
-            People usually wait here for their trains.
-        </item>
-        <item>
-            This is the largest lake in Finland. It's frozen in winter.
-        </item>
-        <item>
-            My friend invited me to this Finnish-style sauna. It is very easy to breathe here.
-        </item>
+        <item>People usually wait here for their trains.</item>
+        <item>This is the largest lake in Finland. It\'s frozen in winter.</item>
+        <item>My friend invited me to this Finnish-style sauna. It is very easy to breathe here.</item>
     </string-array>
 
     <!-- tampere   -->
@@ -49,21 +43,15 @@
     </integer-array>
 
     <string-array name="img_tmp_titles">
-        <item></item>
-        <item></item>
-        <item></item>
+        <item>a</item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 
     <string-array name="img_tmp_descriptions">
-        <item>
-
-        </item>
-        <item>
-
-        </item>
-        <item>
-
-        </item>
+        <item>a</item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 
     <!-- helsinki   -->
@@ -74,21 +62,15 @@
     </integer-array>
 
     <string-array name="img_hls_titles">
-        <item></item>
-        <item></item>
-        <item></item>
+        <item>a</item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 
     <string-array name="img_hls_descriptions">
-        <item>
-
-        </item>
-        <item>
-
-        </item>
-        <item>
-
-        </item>
+        <item>a</item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 
     <!-- tallinn   -->
@@ -98,16 +80,12 @@
     </integer-array>
 
     <string-array name="img_tln_titles">
-        <item></item>
-        <item></item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 
     <string-array name="img_tln_descriptions">
-        <item>
-
-        </item>
-        <item>
-
-        </item>
+        <item>a</item>
+        <item>a</item>
     </string-array>
 </resources>

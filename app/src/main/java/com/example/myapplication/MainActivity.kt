@@ -5,7 +5,6 @@ import android.os.Bundle
 import android.widget.Button
 import android.view.View
 import androidx.activity.enableEdgeToEdge
-import androidx.annotation.UiContext
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -53,7 +52,7 @@ class MainActivity : AppCompatActivity() {
                 name = cityName,
                 description = citiesDescriptions[i],
                 images = when (cityName) {
-                    "Lappeennranta" -> lpnImages
+                    "Lappeenranta" -> lpnImages
                     "Tampere" -> tmpImages
                     "Helsinki" -> hlsImages
                     "Tallinn" -> tlnImages
@@ -69,26 +68,19 @@ class MainActivity : AppCompatActivity() {
             findViewById(R.id.HelsinkiBtn),
             findViewById(R.id.TalinnBtn)
         )
-        val intent = Intent(this, DetailedActivity::class.java)
-        var selectedBtn: View = buttons[0]
+        var selectedIndex = 0
 
         // forgive only one
-        buttons.forEach { button ->
+        buttons.forEachIndexed { index, button ->
             button.setOnClickListener {
-                selectedBtn?.isSelected = false
+                buttons[selectedIndex].isSelected = false
                 button.isSelected = true
-                selectedBtn = button
+                selectedIndex = index
             }
         }
 
         decideBtn.setOnClickListener {
-            when(selectedBtn) {
-                buttons[0] -> openCityDetail(cityInfos[0])
-                buttons[1] -> openCityDetail(cityInfos[1])
-                buttons[2] -> openCityDetail(cityInfos[2])
-                buttons[3] -> openCityDetail(cityInfos[3])
-                else -> return@setOnClickListener;
-            }
+            openCityDetail(cityInfos[selectedIndex])
         }
     }
     private fun createImages(
