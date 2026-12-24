@@ -17,11 +17,11 @@
     </string-array>
 
     <!--  lappeenranta  -->
-    <integer-array name="img_lpn_ids">
+    <array name="img_lpn_ids">
         <item>@drawable/img_lpn_travelcenter</item>
         <item>@drawable/img_lpn_saimaa</item>
         <item>@drawable/img_lpn_cottage</item>
-    </integer-array>
+    </array>
 
     <string-array name="img_lpn_titles">
         <item>A place to relax at the station</item>
@@ -36,11 +36,11 @@
     </string-array>
 
     <!-- tampere   -->
-    <integer-array name="img_tmp_ids">
+    <array name="img_tmp_ids">
         <item>@drawable/img_tmp_hill</item>
         <item>@drawable/img_tmp_moomin</item>
         <item>@drawable/img_tmp_sauna</item>
-    </integer-array>
+    </array>
 
     <string-array name="img_tmp_titles">
         <item>a</item>
@@ -55,11 +55,11 @@
     </string-array>
 
     <!-- helsinki   -->
-    <integer-array name="img_hls_ids">
+    <array name="img_hls_ids">
         <item>@drawable/img_hls_sauna1</item>
         <item>@drawable/img_hls_sauna2</item>
         <item>@drawable/img_hls_sauna3</item>
-    </integer-array>
+    </array>
 
     <string-array name="img_hls_titles">
         <item>a</item>
@@ -74,10 +74,10 @@
     </string-array>
 
     <!-- tallinn   -->
-    <integer-array name="img_tln_ids">
+    <array name="img_tln_ids">
         <item>@drawable/img_tln_christmas</item>
         <item>@drawable/img_tln_church</item>
-    </integer-array>
+    </array>
 
     <string-array name="img_tln_titles">
         <item>a</item>

@@ -25,24 +25,41 @@ class MainActivity : AppCompatActivity() {
         val citiesDescriptions = resources.getStringArray(R.array.city_descriptions)
 
         // lappeenranta
-        val lpnIds = resources.getIntArray(R.array.img_lpn_ids)
+        var typedArray = resources.obtainTypedArray((R.array.img_lpn_ids))
+        val lpnIds = IntArray(typedArray.length()) { index ->
+            typedArray.getResourceId(index, 0)
+        }
+        typedArray.recycle()
         val lpnTitles = resources.getStringArray((R.array.img_lpn_titles))
         val lpnDescriptions = resources.getStringArray((R.array.img_lpn_descriptions))
         val lpnImages: List<Image> = createImages(lpnIds, lpnTitles, lpnDescriptions)
+
         // tampere
-        val tmpIds = resources.getIntArray(R.array.img_tmp_ids)
+        typedArray = resources.obtainTypedArray(R.array.img_tmp_ids)
+        val tmpIds = IntArray(typedArray.length()) { index ->
+            typedArray.getResourceId(index, 0)
+        }
+        typedArray.recycle()
         val tmpTitles = resources.getStringArray((R.array.img_tmp_titles))
         val tmpDescriptions = resources.getStringArray((R.array.img_tmp_descriptions))
         val tmpImages: List<Image> = createImages(tmpIds, tmpTitles, tmpDescriptions)
 
         // helsinki
-        val hlsIds = resources.getIntArray(R.array.img_hls_ids)
+        typedArray = resources.obtainTypedArray((R.array.img_hls_ids))
+        val hlsIds = IntArray(typedArray.length()) { index ->
+            typedArray.getResourceId(index, 0)
+        }
+        typedArray.recycle()
         val hlsTitles = resources.getStringArray((R.array.img_hls_titles))
         val hlsDescriptions = resources.getStringArray((R.array.img_hls_descriptions))
         val hlsImages: List<Image> = createImages(hlsIds, hlsTitles, hlsDescriptions)
 
         // tallinn
-        val tlnIds = resources.getIntArray(R.array.img_tln_ids)
+        typedArray = resources.obtainTypedArray((R.array.img_tln_ids))
+        val tlnIds = IntArray(typedArray.length()) { index ->
+            typedArray.getResourceId(index, 0)
+        }
+        typedArray.recycle()
         val tlnTitles = resources.getStringArray((R.array.img_tln_titles))
         val tlnDescriptions = resources.getStringArray((R.array.img_tln_descriptions))
         val tlnImages: List<Image> = createImages(tlnIds, tlnTitles, tlnDescriptions)

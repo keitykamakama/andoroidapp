@@ -10,7 +10,6 @@
         android:layout_height="200dp"
         android:layout_weight="1"
         android:adjustViewBounds="true"
-        android:rotation="90"
         app:layout_constraintStart_toStartOf="parent"
         app:srcCompat="@drawable/img_lpn_cottage" />
 
