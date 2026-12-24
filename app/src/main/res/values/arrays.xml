@@ -43,15 +43,15 @@
     </array>
 
     <string-array name="img_tmp_titles">
-        <item>a</item>
-        <item>a</item>
-        <item>a</item>
+        <item>Pyynikki Hill and Its Building</item>
+        <item>The Moomin Museum</item>
+        <item>The Oldest Public Sauna</item>
     </string-array>
 
     <string-array name="img_tmp_descriptions">
-        <item>a</item>
-        <item>a</item>
-        <item>a</item>
+        <item>This is one of the highest points in Tampere. The city is located between two large lakes, and the view from here was beautiful.</item>
+        <item>Tampere is home to the world\'s only Moomin Museum. There were lots of Moomin models and displays.</item>
+        <item>Tampere is known as the birthplace of public sauna culture. People here seem to have a high tolerance for heat. It was way too hot for me!</item>
     </string-array>
 
     <!-- helsinki   -->
@@ -62,15 +62,15 @@
     </array>
 
     <string-array name="img_hls_titles">
-        <item>a</item>
-        <item>a</item>
-        <item>a</item>
+        <item>Kotiharjun Sauna</item>
+        <item>Kulttuurisauna</item>
+        <item>Löyly</item>
     </string-array>
 
     <string-array name="img_hls_descriptions">
-        <item>a</item>
-        <item>a</item>
-        <item>a</item>
+        <item>I bought a pair of slippers with their logo, and I still use them. The sauna itself was great, too. The atmosphere felt more lively and social, almost like a party.</item>
+        <item>The owner told me that this place is like a shrine, so visitors should stay quiet and take in the atmosphere. I realized that every sauna has its own unique character.</item>
+        <item>This place has a smoke sauna, but I think it is also a great place for sightseeing. I especially recommend it if you want to take a dip in the sea.</item>
     </string-array>
 
     <!-- tallinn   -->
@@ -80,12 +80,12 @@
     </array>
 
     <string-array name="img_tln_titles">
-        <item>a</item>
-        <item>a</item>
+        <item>Getting Ready for the Christmas Market</item>
+        <item>A Tall, Pointed Church</item>
     </string-array>
 
     <string-array name="img_tln_descriptions">
-        <item>a</item>
-        <item>a</item>
+        <item>People were preparing for the Christmas market. It was a compact market, but the cityscape was beautiful.</item>
+        <item>I came across a very tall church with a pointed spire. My first reaction was, "Wow, this is so European!"</item>
     </string-array>
 </resources>

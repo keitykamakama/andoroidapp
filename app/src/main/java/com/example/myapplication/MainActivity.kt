@@ -8,6 +8,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import kotlin.let
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -85,19 +86,23 @@ class MainActivity : AppCompatActivity() {
             findViewById(R.id.HelsinkiBtn),
             findViewById(R.id.TalinnBtn)
         )
-        var selectedIndex = 0
+        var selectedIndex: Int? = null
 
         // forgive only one
         buttons.forEachIndexed { index, button ->
             button.setOnClickListener {
-                buttons[selectedIndex].isSelected = false
+                selectedIndex?.let {
+                    buttons[it].isSelected = false
+                }
                 button.isSelected = true
                 selectedIndex = index
             }
         }
 
         decideBtn.setOnClickListener {
-            openCityDetail(cityInfos[selectedIndex])
+            selectedIndex?.let {
+                openCityDetail(cityInfos[it])
+            }
         }
     }
     private fun createImages(
